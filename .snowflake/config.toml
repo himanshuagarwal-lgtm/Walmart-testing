@@ -1,0 +1,8 @@
+[connections.my_example_connection]
+account = "WEDSQVX-PATTERN"
+user = "HIMANSHU.AGARWAL@PATTERN.COM"
+authenticator = "externalbrowser"
+role = "DATA_FANATICS_READ_ROLE"
+warehouse = "<none selected>"
+database = "<none selected>"
+schema = "<none selected>"
